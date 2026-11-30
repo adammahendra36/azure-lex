@@ -1,0 +1,2 @@
+-- azure-lex — minimal Lua helper module
+-- Author: @adammahendra36
